@@ -1,0 +1,445 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== BODY (NEON BACKGROUND VIBES) ===== */
+body {
+  background: #0b0b0f;
+  color: #eaeaea;
+  line-height: 1.6;
+  padding: 20px;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ===== CORNER GLOW MAGIC ✨ ===== */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  width: 400px;
+  height: 400px;
+  filter: blur(80px);
+  z-index: -1;
+  opacity: 0.6;
+}
+
+body::before {
+  top: -150px;
+  left: -150px;
+  background: radial-gradient(circle, #00ffff, transparent 60%);
+}
+
+body::after {
+  bottom: -150px;
+  right: -150px;
+  background: radial-gradient(circle, #ff00ff, transparent 60%);
+}
+
+/* ===== TITLE ===== */
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  color: #ffffff;
+  text-shadow: 0 0 15px rgba(0,255,255,0.4);
+}
+
+/* ===== HR LINE ===== */
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #00ffff, transparent);
+  margin: 20px 0;
+}
+
+/* ===== MAIN CONTENT CARD ===== */
+.maincontent {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.1);
+}
+
+/* ===== CHAPTER HEADINGS ===== */
+h2 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #00ffff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ===== SUB TITLES (b tags) ===== */
+b {
+  display: inline-block;
+  margin: 10px 0;
+  color: #ffccff;
+  font-size: 1.05rem;
+}
+
+/* ===== LISTS ===== */
+ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+li {
+  padding: 6px 0;
+  transition: 0.2s;
+}
+
+/* hover glow chaos 😈 */
+li:hover {
+  color: #00ffff;
+  transform: translateX(5px);
+  text-shadow: 0 0 10px rgba(0,255,255,0.5);
+  cursor: default;
+}
+
+/* ===== CONTROL CENTER ===== */
+
+.controls {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.chapter-buttons button,
+.random-box button {
+
+    background: transparent;
+    color: white;
+    border: 1px solid #00ffff;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+
+.chapter-buttons button:hover,
+.random-box button:hover {
+
+    background: #00ffff;
+    color: black;
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #00ffff;
+
+}
+
+
+
+.random-box {
+
+    margin: 25px auto;
+    max-width: 500px;
+    padding: 20px;
+
+    background: rgba(255,255,255,0.08);
+
+    border-radius: 15px;
+
+    box-shadow:
+    0 0 20px rgba(255,0,255,0.2);
+
+}
+
+
+.random-box h3 {
+
+    color:#ffccff;
+    margin-bottom:15px;
+
+}
+
+
+#activity {
+
+    min-height:50px;
+
+    font-size:1.2rem;
+
+    color:#00ffff;
+
+    margin-bottom:15px;
+
+}
+
+
+/* Theme Switch */
+
+.theme-switcher{
+
+    position:fixed;
+
+    top:20px;
+
+    right:20px;
+
+    display:flex;
+
+    gap:10px;
+
+    z-index:999;
+
+}
+
+.theme-switcher button{
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    backdrop-filter:blur(8px);
+
+}
+
+.theme-switcher button:hover{
+
+    transform:scale(1.12);
+
+}
+
+/* LIGHT */
+
+body.light{
+
+    background:#f4f4f4;
+    color:#111;
+
+}
+
+body.light .maincontent{
+
+    background:white;
+    color:#111;
+
+}
+
+
+/* DARK */
+
+body.dark{
+
+    background:#121212;
+    color:white;
+
+}
+
+body.dark .maincontent{
+
+    background:#222;
+
+}
+
+
+/* NEON */
+
+body.neon{
+
+    background:#0b0b0f;
+    color:#eaeaea;
+
+}
+
+
+/* ===== LIGHT THEME ===== */
+
+body.light::before,
+body.light::after{
+    display:none;
+}
+
+body.light h1{
+    color:#111;
+    text-shadow:none;
+}
+
+body.light h2{
+    color:#0066cc;
+}
+
+body.light b{
+    color:#7a2dbb;
+}
+
+body.light hr{
+    background:#ccc;
+}
+
+body.light .maincontent{
+
+    background:white;
+
+    box-shadow:0 0 20px rgba(0,0,0,.1);
+
+}
+
+body.light .chapter-buttons button,
+body.light .random-box button{
+
+    color:#111;
+
+    border:1px solid #444;
+
+}
+
+body.light .chapter-buttons button:hover,
+body.light .random-box button:hover{
+
+    background:#111;
+
+    color:white;
+
+    box-shadow:none;
+
+}
+
+body.light #activity{
+
+    color:#0066cc;
+
+}
+
+
+/* ===== DARK THEME ===== */
+
+body.dark::before,
+body.dark::after{
+
+    display:none;
+
+}
+
+body.dark h1{
+
+    text-shadow:none;
+
+}
+
+body.dark h2{
+
+    color:#61afef;
+
+}
+
+body.dark b{
+
+    color:#d19a66;
+
+}
+
+body.dark hr{
+
+    background:#444;
+
+}
+
+body.dark .maincontent{
+
+    background:#1e1e1e;
+
+    box-shadow:none;
+
+}
+
+body.dark .chapter-buttons button,
+body.dark .random-box button{
+
+    border:1px solid #555;
+
+}
+
+body.dark .chapter-buttons button:hover,
+body.dark .random-box button:hover{
+
+    background:#333;
+
+    color:white;
+
+    box-shadow:none;
+
+}
+
+body.dark li:hover{
+
+    color:#61afef;
+
+    text-shadow:none;
+
+}
+
+
+body.neon::before,
+body.neon::after{
+
+    display:block;
+
+}
+
+/* SEARCH */
+
+.search-box{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+.search-box input{
+
+    width:60%;
+
+    max-width:500px;
+
+    padding:12px 18px;
+
+    border-radius:12px;
+
+    border:none;
+
+    outline:none;
+
+    font-size:16px;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    backdrop-filter:blur(10px);
+
+    transition:.3s;
+
+}
+
+.search-box input:focus{
+
+    box-shadow:0 0 15px #00ffff;
+
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>100 THINGS TO DO WHEN BORED</h1>
+    <hr>
+    <div class="controls">
+
+        <div class="search-box">
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search activities..."
+        onkeyup="searchActivities()"
+    >
+</div>
+
+        <h2>Boredom Control Center 🎮</h2>
+
+        <div class="chapter-buttons">
+            <button onclick="goToChapter('chapter1')">Physical 🥊</button>
+            <button onclick="goToChapter('chapter2')">Mental 🧠</button>
+            <button onclick="goToChapter('chapter3')">Creative 🎨</button>
+            <button onclick="goToChapter('chapter4')">Digital 💻</button>
+            <button onclick="goToChapter('chapter5')">Chill 🌙</button>
+            <button onclick="goToChapter('chapter6')">Outdoor 🌳</button>
+            <button onclick="goToChapter('chapter7')">Challenges 🔥</button>
+            <button onclick="goToChapter('chapter8')">Organisation 📦</button>
+        </div>
+
+
+        <div class="random-box">
+            <h3>🎲 Random Activity Generator</h3>
+
+            <p id="activity">
+                Click the button. Let fate decide 💀
+            </p>
+
+            <button onclick="randomActivity()">
+                I AM BORED, HELP ME 😭
+            </button>
+        </div>
+
+    </div>
+    <div class="maincontent">
+        <h2 id="chapter1">Chapter 1 : PHYSICAL</h2>
+        <b>Exercise based</b>
+        <ul>
+            <li>Do today's workout</li>
+            <li>Practise Karate (kihon)</li>
+            <li>Do Extra Fatigue Exercises</li>
+            <li>Do random dancing </li>
+            <li>Practice Katas</li>
+            <li>Do Stretching</li>
+            <li>Walk around the Society/Home</li>
+            <li>Do Speed Cycling</li>
+            <li>Do parkour (Home/society)</li>
+            <li>Clean and Air your cycle</li>
+        </ul>
+        <b>Cleaning, Body & More</b>
+        <ul>
+            <li>Quick room Cleanup</li>
+            <li>Organize your Drawer</li>
+            <li>Clean your bed</li>
+            <li>Clean and Sort your Almirah</li>
+            <li>Throw Unused Items</li>
+            <li>Wash your face</li>
+            <li>Take a Quick Shower</li>
+            <li>Do a Ice bath</li>
+            <li>Try New Hairstyles</li>
+            <li>Do a quick Masturbait session</li>
+        </ul>
+        <h2 id="chapter2">Chapter 2 : MENTAL</h2>
+        <b>Logic & Brain Based</b>
+        <ul>
+            <li>Do Math Questions</li>
+            <li>Do a IQ or Riddle Test Online</li>
+            <li>Play a Game of Chess, Ludo, Uno etc.</li>
+            <li>Do Logical questions by ChatGPT</li>
+            <li>Analyze your Real Life and think about it</li>
+        </ul>
+        <b>Study & learning</b>
+        <ul>
+            <li>Study any Chapter From any subject</li>
+            <li>Revise Only headers and Short summaries of a Chapter</li>
+            <li>Learn a new concept</li>
+            <li>Take a test of what youve revised</li>
+            <li>Learn a new skill</li>
+        </ul>
+        <b>Skills & Writing</b>
+        <ul>
+            <li>Practice Pen-Spinning</li>
+            <li>Practice a newly learned skill</li>
+            <li>Make a skill presenting fake show and make your own award</li>
+            <li>try Pen-Spinning new methods</li>
+            <li>try challenges</li>
+            <li>Write a story</li>
+            <li>Complete incomplete work</li>
+            <li>fix handwriting and make notebooks presentable</li>
+            <li>do brain dump</li>
+            <li>write a fake checklist</li>
+        </ul>
+        <h2 id="chapter3">Chapter 3 : CREATIVE</h2>
+
+        <b>Skill based</b>
+        <ul>
+            <li>Make a Quick Sketch</li>
+            <li>Make a Coloured Drawing</li>
+            <li>Try Drawing challenges</li>
+            <li>Make a New original character</li>
+            <li>Make mandala art</li>
+            <li>Make random patterns and colour it</li>
+            <li>Try different colour types</li>
+            <li>Learn a new Colouring or Shading Theory</li>
+            <li>Do paper origami</li>
+            <li>Improve Shading</li>
+        </ul>
+        <h2 id="chapter4">Chapter 4 : DIGITAL</h2>
+        <b>Productivity</b>
+        <ul>
+            <li>Make a website using HTML</li>
+            <li>Add CSS to it</li>
+            <li>Add JS to it</li>
+            <li>Learn Excel, Powerpoint or Word</li>
+            <li>Do Fake office Work</li>
+            <li>Learn Photo/Video Editing</li>
+            <li>Make a fake movie trailer using movie trailer</li>
+            <li>Try New Useful Software</li>
+            <li>Organize Drives & Free up space</li>
+            <li>Clean Laptop physically</li>
+        </ul>
+        <b>Fun & Entertainment</b>
+        <ul>
+            <li>Play Games</li>
+            <li>Make a Long, Easy Geometry Dash Level</li>
+            <li>Try Gaming challenges</li>
+            <li>Do Roblox Arsenal + Songs</li>
+            <li>Try New games</li>
+            <li>Try new fun things</li>
+            <li>Chill talk with ChatGPT</li>
+            <li>Watch a YT long Video</li>
+            <li>Doomscroll</li>
+            <li>Watch Funny vids</li>
+        </ul>
+        <h2 id="chapter5">Chapter 5 : Chill</h2>
+        <b>Rest</b>
+        <ul>
+            <li>Lie Down, eyes closed, dark room</li>
+            <li>Sleep/Nap</li>
+            <li>Dark room, Stare at fan</li>
+            <li>Lie down while rain sound plays</li>
+            <li>lie and do daydreaming</li>
+        </ul>
+        <b>Chill</b>
+        <ul>
+            <li>A Mind reset (Stretching, then water full glass, then eyes closed for a second)</li>
+            <li>Songs + head down Dim lights</li>
+            <li>Light Mind fresh gaming</li>
+            <li>Do nothing</li>
+            <li>light music while trying to sleep</li>
+            <li>Sit near the window and look otuside.</li>
+            <li>Put on headphones and listen to some lofi music</li>
+        </ul>
+        <h2 id="chapter6">Chapter 6 : Outdoor</h2>
+        <ul>
+            <li>Do a Walk Outside</li>
+            <li>Do Cycling outside</li>
+            <li>Do Running Outside</li>
+            <li>Go outside with Cycle and explore new places</li>
+            <li>Go to the park and have some fun</li>
+            <li>Take your cycle and go till your school as fast as possible, try breaking record</li>
+            <li>Go outside for a rain walk if its raining</li>
+            <li>Climb Up and Down stairs</li>
+            <li>Go the terrace and watch the view</li>
+            <li>Visit Parking and look for cars and bikes</li>
+        </ul>
+        <h2 id="chapter7">Chapter 7 : Challenges</h2>
+        <ul>
+            <li>Beat Your Personal Best in Any Exercise</li>
+            <li>Complete a 30-Minute No-Screen Challenge</li>
+            <li>Learn One Completely New Thing in Under 15 Minutes</li>
+            <li>Finish One Task Before a 10-Minute Timer Runs Out</li>
+            <li>Complete 3 Random Activities From This Website</li>
+            <li>Complete 5 Activities From Different Chapters</li>
+            <li>Memorize a Deck of 20 Random Words in 10 Minutes</li>
+            <li>Stand on one leg for 2 mins</li>
+            <li>Try not to laugh for 10 mins (in school)</li>
+            <li>Blink As less as you can for 1 minute</li>
+        </ul>
+        <h2 id="chapter8">Chapter 8 : Organisation</h2>
+        <ul>
+            <li>Organize Your Desk</li>
+            <li>Organize Digital Photos and files</li>
+            <li>Sort Your Clothes</li>
+            <li>Organize Your Books</li>
+            <li>Clean and Organize your bag</li>
+            <li>Arrange your bed properly</li>
+        </ul>
+    </div>
+
+    <hr>
+
+
+    <div class="theme-switcher">
+
+        <button onclick="setTheme('light')">☀</button>
+
+        <button onclick="setTheme('dark')">🌙</button>
+
+        <button onclick="setTheme('neon')">💜</button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+
+
+
+</body>
+
+</html>
